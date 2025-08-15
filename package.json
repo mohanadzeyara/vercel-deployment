@@ -1,0 +1,12 @@
+{
+  "name": "rest-api-checkpoint",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "vercel dev"
+  },
+  "dependencies": {
+    "mongoose": "^7.8.7"
+  }
+}
